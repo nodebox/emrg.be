@@ -214,7 +214,6 @@ title: Publications
 	(2014).
 	<cite>Agile Data Mining &amp; Visualization</cite>. 
 	Presented at OpenVis Conference 2014, Boston, USA.
-	<a href="https://www.youtube.com/watch?v=0oUP7uHAsNA" class="attachment">MOV</a>
 </div>
 
 <div class="publication talk box">
