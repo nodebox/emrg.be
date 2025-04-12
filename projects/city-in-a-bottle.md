@@ -30,11 +30,3 @@ City In A Bottle is an interactive project bordering between art, science and ga
 
 <h3>References</h3>
 <p class="cite"><small>De Smedt T., Lechat L., Daelemans W. (2011). <cite>Generative art inspired by nature, in NodeBox.</cite> In: Applications of Evolutionary Computation, Part II, LCNS 6625, pp. 264-272, Springer.</small></p>
-
-<h3>Deliverables</h3>
-<a href="../software/nodebox-opengl.html" class="tag-software">NodeBox for OpenGL</a>
-
-<h3>Website</h3>
-[www.cityinabottle.org](http://www.cityinabottle.org)
-
-[vaf]: http://www.vaf.be/
