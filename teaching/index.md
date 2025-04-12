@@ -63,7 +63,7 @@ Click a link in the overview below to view related background information:
 		<td data-title="Country">FI</td>
 		<td data-title="Year">2004</td>
 		<td data-title="Teachers"><a href="../people/lucas-nijs.html" class="author">Nijs L.</a></td>
-		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, <a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a></td>
+		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a></td>
 	</tr>
 	<tr>
 		<td data-title="Class"><a href="http://workshops.nodebox.net/2005/">NodeBox</a></td>
@@ -71,7 +71,7 @@ Click a link in the overview below to view related background information:
 		<td data-title="Country">FI</td>
 		<td data-title="Year">2005</td>
 		<td data-title="Teachers"><a href="../people/lucas-nijs.html" class="author">Nijs L.</a></td>
-		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, <a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a></td>
+		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a></td>
 	</tr>
 	<tr>
 		<td data-title="Class"><a href="http://workshops.nodebox.net/2007/">NodeBox</a></td>
@@ -79,7 +79,7 @@ Click a link in the overview below to view related background information:
 		<td data-title="Country">FI</td>
 		<td data-title="Year">2007</td>
 		<td data-title="Teachers"><a href="../people/lucas-nijs.html" class="author">Nijs L.</a></td>
-		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, <a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a></td>
+		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a></td>
 	</tr>
 	<tr>
 		<td data-title="Class"><a href="http://www.designlooksnice.com/Helsinki2008.html">NodeBox</a></td>
@@ -87,7 +87,7 @@ Click a link in the overview below to view related background information:
 		<td data-title="Country">FI</td>
 		<td data-title="Year">2008</td>
 		<td data-title="Teachers"><a href="../people/lucas-nijs.html" class="author">Nijs L.</a></td>
-		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, <a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a></td>
+		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a></td>
 	</tr>
 	<tr>
 		<td data-title="Class"><a href="http://www.designlooksnice.com/Lahti2009.html">Generative Art</a></td>
@@ -95,7 +95,7 @@ Click a link in the overview below to view related background information:
 		<td data-title="Country">FI</td>
 		<td data-title="Year">2009</td>
 		<td data-title="Teachers"><a href="../people/lucas-nijs.html" class="author">Nijs L.</a></td>
-		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, <a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a></td>
+		<td data-title="&nbsp;"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a></td>
 	</tr>
 	<tr>
 		<td data-title="Class"><a href="http://workshops.nodebox.net/2011-helsinki/">NodeBox</a></td>
@@ -134,7 +134,7 @@ Click a link in the overview below to view related background information:
 		<td data-title="Institute">KASKA, Antwerp</td>
 		<td data-title="Country">BE</td>
 		<td data-title="Year">2011</td>
-		<td data-title="Teachers">Crombez T., <a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a></td>
+		<td data-title="Teachers">Crombez T.</td>
 		<td data-title="&nbsp;"></td>
 	</tr>
 	<tr>
@@ -142,7 +142,7 @@ Click a link in the overview below to view related background information:
 		<td data-title="Institute">Better Nouveau, Torino</td>
 		<td data-title="Country">IT</td>
 		<td data-title="Year">2011</td>
-		<td data-title="Teachers"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, <a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a></td>
+		<td data-title="Teachers"><a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a></td>
 		<td data-title="&nbsp;"></td>
 	</tr>
 	<tr>
