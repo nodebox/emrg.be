@@ -7,8 +7,6 @@ authors:
   - [Frederik De Bleser, ../people/frederik-de-bleser.html]
 license:
   - BSD
-documentation:
-  - http://www.cityinabottle.org/nodebox
 images:
   - [nodebox-opengl/nogl1.jpg, NOGL + GLSL mirror shader]
   - [nodebox-opengl/nogl2.jpg, NOGL + Twitter graph visualization]
