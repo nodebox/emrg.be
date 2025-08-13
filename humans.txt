@@ -3,7 +3,6 @@
 TEAM
 ====
 - Frederik De Bleser: Coding
-- Tom De Smedt: Design
 
 SITE
 ====
