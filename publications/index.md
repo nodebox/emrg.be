@@ -3,56 +3,6 @@ layout: default
 section: publications
 title: Publications
 ---
-<h2>Academic publications</h2>
-<!-- Peer-reviewed journal papers, conference proceedings, book chapters, technical reports, PhD theses. -->
-<!-- =================================================================================================== -->
-
-<div class="publication box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a>, 
-	Crombez T. 
-	(2016). 
-	<cite>Automatic Timeline Visualization of Paintings.</cite> 
-	Digital Humanities Benelux Conference (DHBenelux 2016).
-</div>
-
-<div class="publication box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a>, 
-	<a href="../people/pieter-heremans.html" class="author">Heremans P.</a>, 
-	<a href="../people/ludivine-lechat.html" class="author">Lechat L.</a>, 
-	Dhooghe G. 
-	(submitted 2015). 
-	<cite>An EEG study of creativity in expert classical musicians.</cite> 
-</div>
-
-<div class="publication box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a> 
-	(2012). 
-	<cite>VALENCE: Affective visualisation using EEG.</cite> 
-	Digital Creativity, 23(3-4): 272-277.
-</div>
-
-<div class="publication box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
-	<a href="http://www.clips.ua.ac.be/people/walter-daelemans" class="author">Daelemans W.</a> 
-	(2011). 
-	<cite>Generative art inspired by nature, in NodeBox.</cite> 
-	Applications of Evolutionary Computation, Part II, LNCS 6625: 264–272, Springer. 
-</div>
-
-<div class="publication box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, 
-	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a> 
-	(2010). 
-	<cite>NodeBox 2.</cite> 
-	Proceedings of the 16th International Symposium on Electronic Art (ISEA 2010), 350–352.
-</div>
-
-<br>
 <h2>Press coverage</h2>
 <!-- Newspaper articles about EMRG and citing EMRG or EMRG members. -->
 <!-- =================================================================================================== -->
@@ -85,15 +35,6 @@ title: Publications
 <!-- =================================================================================================== -->
 
 <div class="publication exhibition box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a>, 
-	Crombez T. 
-	(2016). 
-	<cite>Automatic Timeline Visualization of Paintings.</cite> 
-	Presented at Showroom2, Sint Lucas Antwerpen, BE.
-</div>
-
-<div class="publication exhibition box">
 	<a href="../people/ludivine-lechat.html" class="author">Lechat L.</a> 
 	(2016). 
 	<cite>Digital Nature.</cite> 
@@ -101,75 +42,23 @@ title: Publications
 </div>
 
 <div class="publication exhibition box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
 	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a>, 
-	<a href="../people/pieter-heremans.html" class="author">Heremans P.</a>, 
-	<a href="../people/lechat-ludivine.html" class="author">Lechat L.</a> 
-	(2015). 
-	<cite>Flow.</cite> 
-	Presented at Pressure Cooking Festival (Festival of Flanders), Casino, Tongeren, BE.
-</div>
-
-<div class="publication exhibition box">
-	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2013). 
 	<cite>Valence: affective visualization using EEG.</cite> 
 	Presented at World Maker Faire, New York Hall of Science, NY, USA. 
 </div>
 
 <div class="publication exhibition box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
 	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
-	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a> 
-	(2011). 
-	<cite>Valence: affective visualization using EEG.</cite> 
-	Presented at Interieur 2012. 20–28 October 2012, Buda, Kortrijk, Belgium.
-</div>
-
-<div class="publication exhibition box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
-	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a> 
-	(2011). 
-	<cite>Valence: affective visualization using EEG.</cite> 
-	Presented at Creativity World Forum 2011, Hasselt, Belgium.
-</div>
-
-<div class="publication exhibition box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
-	Cols J. 
-	(2010). 
-	<cite>Nebula + Superfolia + Creature.</cite> 
-	Presented at Creativity World Biennale 2010, Oklahoma, United States.
-</div>
-
-<div class="publication exhibition box">
-	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2010). 
 	<cite>Wallflower: generative wallpaper.</cite> 
 	Presented at Design Nature, international design biennale, Liege, Belgium.
 </div>
 
 <div class="publication exhibition box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a>, 
-	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
-	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, 
-	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a>, 
-	Marinus M. 
-	(2010). 
-	<cite>NodeBox + DarkMatr + Creatures.</cite> 
-	Presented at E-Culture Fair 2010, Dortmund, Germany. 
-</div>
-
-<div class="publication exhibition box">
 	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a>, 
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, 
 	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
 	<a href="http://ludivinelechat.be" class="author">Lechat L.</a> 
 	(2010). 
 	<cite>Selected works.</cite> 
@@ -178,26 +67,14 @@ title: Publications
 
 <div class="publication exhibition box">
 	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2010). 
 	<cite>Nanophysical: an artistic visualization of a biochip.</cite> 
 	Permanent exhibition at IMEC, Leuven, Belgium 
 </div>
 
 <div class="publication exhibition box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
-	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
-	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, 
-	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a> 
-	(2007). 
-	<cite>Evolution.</cite> 
-	Presented at C.Stem 2007, AB+, Torino, Italy.
-</div>
-
-<div class="publication exhibition box">
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, 
 	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2005). 
 	<cite>Blotter.</cite> 
 	Presented at Time Canvas, Museum of Modern Art, Antwerpen, Belgium.
@@ -210,7 +87,6 @@ title: Publications
 
 <div class="publication talk box">
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2014).
 	<cite>Agile Data Mining &amp; Visualization</cite>. 
 	Presented at OpenVis Conference 2014, Boston, USA.
@@ -239,7 +115,6 @@ title: Publications
 
 <div class="publication talk box">
 	<a href="../people/lieven-menschaert.html" class="author">Menschaert L.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2013). 
 	<cite>Valence: affective visualization using EEG.</cite> 
 	Presented at World Maker Faire, New York Hall of Science, NY, USA.
@@ -265,7 +140,6 @@ title: Publications
 </div>
 
 <div class="publication talk box">
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
 	<a href="http://ludivinelechat.be" class="author">Lechat L.</a>, 
 	<a href="http://www.clips.ua.ac.be/people/walter-daelemans" class="author">Daelemans W.</a> 
 	(2011).  
@@ -275,7 +149,6 @@ title: Publications
 
 <div class="publication talk box">
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
 	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a> 
 	(2010). 
 	<cite>NodeBox 2</cite>. 
@@ -284,7 +157,6 @@ title: Publications
 
 <div class="publication talk box">
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>, 
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
 	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a> 
 	(2010). 
 	<cite>NodeBox 2</cite>. 
@@ -293,7 +165,6 @@ title: Publications
 
 <div class="publication talk box">
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>,
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a>, 
 	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a> 
 	(2007). 
 	<cite>NodeBox</cite>. 
@@ -303,7 +174,6 @@ title: Publications
 <div class="publication talk box">
 	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a>
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>,
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2007). 
 	<cite>NodeBox</cite>. 
 	Presented at the Integrated 2007 conference, Internationale Kunstcampus deSingel, Antwerpen, Belgium.
@@ -312,7 +182,6 @@ title: Publications
 <div class="publication talk box">
 	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a>, 
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>,
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2005). 
 	<cite>Design Automation</cite>. 
 	Presented at ATypi 2005 conference, University of Art and Design, Helsinki, Finland.
@@ -321,7 +190,6 @@ title: Publications
 <div class="publication talk box">
 	<a href="../people/lucas-nijs.html" class="author">Nijs L.</a>, 
 	<a href="../people/frederik-de-bleser.html" class="author">De Bleser F.</a>,
-	<a href="../people/tom-de-smedt.html" class="author">De Smedt T.</a> 
 	(2004). 
 	<cite>Design Automation</cite>. 
 	Presented at ATypi 2004 conference, Archa Theatre, Prague, Czech Republic.
