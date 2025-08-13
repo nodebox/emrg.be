@@ -5,7 +5,6 @@ title: VALENCE
 coordinator:
   - Imke Debecker
 team:
-  - [Tom De Smedt, ../people/tom-de-smedt.html]
   - [Lieven Menschaert, ../people/lieven-menschaert.html]
   - [Ludivine Lechat, "http://ludivinelechat.be"]
   - Bernard Grundlehner
