@@ -6,7 +6,7 @@ coordinator:
   - [Walter Daelemans, "http://www.clips.ua.ac.be/people/walter-daelemans"]
   - [Lucas Nijs, ../people/lucas-nijs.html]
 team:
-  - [Tom De Smedt, ../people/tom-de-smedt.html]
+  - Tom De Smedt
 keywords:
   - generative art
   - creativity
