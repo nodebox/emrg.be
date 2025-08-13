@@ -7,7 +7,6 @@ coordinator:
   - [Walter Daelemans, "http://www.clips.ua.ac.be/people/walter-daelemans"]
 team:
   - [Frederik De Bleser, ../people/frederik-de-bleser.html]
-  - [Tom De Smedt, ../people/tom-de-smedt.html]
   - [Vincent Van Asch, "http://www.clips.ua.ac.be/people/vincent-van-asch"]
 keywords:
   - generative art
@@ -25,7 +24,3 @@ images:
 
 <h3>Abstract</h3>
 Gravital is funded by IWT (Institute for the Promotion of Innovation by Science and Technology in Flanders) and a consortium of 11 Belgian companies active in the creative industry. It is a collaborative effort by EMRG and CLiPS (Computational Linguistics & Psycholinguistics Research Center, University of Antwerp). The aim is a NodeBox spin-off that links language to AI and to design. Like NodeBox, you will be able to create visuals using simple Python programming code, but also using natural language (i.e. plain English) or with a node-based interface in which you can reconnect blocks like playing with Lego. <em>How do we decide what a visual shape will look like based on textual content?</em> At the moment a visual element is created its visual properties need to be resolved: is it big or small, dark or light, round or edgy? Even when no restrictive statement has been made ("it is red") the system should be able to choose an appropriate solution.
-
-<h3>References</h3>
-<p class="cite"><small>De Smedt T., De Bleser F., Nijs L. (2010). NodeBox 2. In: Proceedings of the 16th International Symposium on Electronic Art (ISEA 2010), pp. 350-352. ISBN 978-3-86895-103-5</small></p>
-<p class="cite"><small>De Smedt T., Van Asch V.,, Daelemans W. (2010). <cite>Memory-based shallow parser for Python.</cite> CLiPS Technical Report Series, CTRS-002, ISSN 2033-3544.</small></p>
