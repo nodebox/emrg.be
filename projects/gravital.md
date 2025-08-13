@@ -13,8 +13,6 @@ keywords:
   - node-based
   - NLP
   - commonsense
-budget:
-  - EUR 267,612
 period:
   - 2007-2009
 images:
