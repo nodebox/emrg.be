@@ -3,7 +3,7 @@ layout: project
 section: projects
 title: FLOW
 coordinator:
-  - [Tom De Smedt, ../people/tom-de-smedt.html]
+  - Tom De Smedt
 team:
   - [Lieven Menschaert, ../people/lieven-menschaert.html]
   - [Pieter Heremans, ../people/pieter-heremans.html]
