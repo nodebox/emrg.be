@@ -15,8 +15,6 @@ keywords:
   - data visualization
   - immersion
   - physical
-budget:
-  - EUR 50,000
 period:
   - 2008-2009
 images:
