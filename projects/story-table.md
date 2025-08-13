@@ -6,7 +6,7 @@ coordinator:
   - [Lucas Nijs, ../people/lucas-nijs.html]
 team:
   - [Ludivine Lechat, ../people/ludivine-lechat.html]
-  - [Tom De Smedt, ../people/tom-de-smedt.html]
+  - Tom De Smedt
   - [Lieven Menschaert, ../people/lieven-menschaert.html]
   - [Frederik De Bleser, ../people/frederik-de-bleser.html]
   - [Pieter Heremans, ../people/pieter-heremans.html]
