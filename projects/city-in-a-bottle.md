@@ -2,8 +2,6 @@
 layout: project
 section: projects
 title: City in a Bottle
-coordinator:
-  - Tom De Smedt
 team:
   - [Frederik De Bleser, ../people/frederik-de-bleser.html]
   - [Ludivine Lechat, "http://ludivinelechat.be"]
@@ -12,9 +10,6 @@ team:
 keywords:
   - generative art
   - emergence
-  - NOGL
-budget:
-  - EUR 22,560
 period:
   - 2008-2012
 images:
