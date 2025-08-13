@@ -5,7 +5,7 @@ title: Digital Nature for Healthcare
 coordinator:
   - [Koen Norga, "https://www.uza.be/persoon/prof-dr-koen-norga"]
   - [Monica Dhar, "http://www.vub.ac.be/EXTO/index.php?option=com_content&task=view&id=134"]
-  - [Tom De Smedt, ../people/tom-de-smedt.html]
+  - Tom De Smedt
 team:
   - [Ludivine Lechat, ../people/ludivine-lechat.html]
 keywords:
