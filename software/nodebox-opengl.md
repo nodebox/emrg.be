@@ -2,9 +2,6 @@
 layout: software
 section: software
 title: NodeBox for OpenGL
-authors:
-  - [Tom De Smedt, ../people/tom-de-smedt.html]
-  - [Frederik De Bleser, ../people/frederik-de-bleser.html]
 license:
   - BSD
 images:
@@ -13,9 +10,9 @@ images:
 ---
 
 <h3>Description</h3>
-NodeBox for OpenGL (NOGL) is a free, cross-platform library for generating 2D animations with Python programming code. It is based on <a href="http://www.pyglet.org" class="tag-software">Pyglet</a> (Python OpenGL toolkit) and augmented with a simple API of drawing commands, near-identical to NodeBox for Mac OS X. Unlike NodeBox for Mac OS X, it does not have an extensive repository of plug-in libraries. However, motion tweening, layers, hardware-accelerated pixel effects (GLSL shaders on-the-fly), geometry &amp; Bézier path interpolation, tesselation and simple physics algorithms have been bundled into the core. Its implementation for graph networks is identical to that in <a href="http://www.clips.ua.ac.be/pages/pattern" class="tag-software">Pattern</a>, so users proficient in both packages can easily switch between graph analysis and graph visualization.
+NodeBox for OpenGL (NOGL) is a free, cross-platform library for generating 2D animations with Python programming code. It is based on <a href="http://www.pyglet.org" class="tag-software">Pyglet</a> (Python OpenGL toolkit) and augmented with a simple API of drawing commands, near-identical to NodeBox for Mac OS X. Unlike NodeBox for Mac OS X, it does not have an extensive repository of plug-in libraries. However, motion tweening, layers, hardware-accelerated pixel effects (GLSL shaders on-the-fly), geometry &amp; Bézier path interpolation, tesselation and simple physics algorithms have been bundled into the core.
 
-NodeBox for OpenGL handles 3D (for example, in <a href="../projects/city-in-a-bottle.html" class="tag-project">City In A Bottle</a>) if one is willing to call OpenGL functions directly. Using VertexArrays it is possible to achieve a decent 3D performance. 
+NodeBox for OpenGL handles 3D if one is willing to call OpenGL functions directly. Using VertexArrays it is possible to achieve a decent 3D performance. 
 
 NodeBox for OpenGL does not have a GUI. Users can work with an external editor of their own choice (we use TextMate).
 
