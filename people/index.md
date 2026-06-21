@@ -20,7 +20,7 @@ title: People
 </div>
 
 <div class="box">
-	<img src="/media/people/stefan-s.jpg" />
+	<img src="/media/people/blank-s.jpg" />
 	<a href="stefan-gabriels.html">Stefan Gabriëls</a><br>Researcher, worked on
 	<a href="../software/nodebox-3.html" class="tag-software">NodeBox 3</a>.
 </div>
